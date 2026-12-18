@@ -1,7 +1,7 @@
 [project]
 name = "evse-assistant"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "Know When You Don't Know: a local LLM that escalates to Claude when Evidential Semantic Entropy says it is uncertain"
 readme = "README.md"
 authors = [
     { name = "Alvaro Serero", email = "alvaroserero@gmail.com" }
@@ -10,11 +10,26 @@ requires-python = ">=3.12"
 dependencies = [
     "networkx>=3.7",
     "numpy>=2.5.5",
-    "pytest>=9.2.0",
+    "torch>=2.5",
+    "transformers>=4.56",
+    "anthropic>=2.0",
+    "python-dotenv>=1.0",
+    "datasets>=3.0",
+    "streamlit>=1.48",
+    "plotly>=5.20",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "httpx>=0.27",
 ]
 
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
+
 [project.scripts]
-gen-ai-final-project = "gen_ai_final_project:main"
+evse-ask = "evse_assistant.cli:main"
+evse-server = "evse_assistant.server:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
