@@ -1,0 +1,10 @@
+# Both a light and a dark theme are defined: switch with the menu (top right)
+# -> Settings -> Theme. The app's charts follow the active theme.
+[theme.light]
+primaryColor = "#1f6feb"
+
+[theme.dark]
+primaryColor = "#58a6ff"
+
+[browser]
+gatherUsageStats = false
