@@ -1,0 +1,53 @@
+id,question,reference,answer_m5,correct_m5,evse_m5,se_m5,unobserved_mass_m5,n_clusters_m5,evse_m3,se_m3,evse_m10,se_m10,api_answer,api_correct,api_cost_usd,judge_local,judge_api
+qb_6552,The Suez Canal joins the Red Sea and which other body of water?,Mediterranean Sea,Mediterranean Sea,True,0.1933,0.0,0.0596,1,0.1933,0.0,0.1933,0.0,Mediterranean Sea,True,0.000548,True,True
+tc_2728,What raw material is used for making glass?,Sand,Silica (sand),True,1.8852,1.6355,0.4666,4,1.5531,0.9711,1.8477,1.7961,Silica sand,True,0.000424,True,True
+tc_678,Who had a 70s No 1 hit with Let's Do It Again?,The Staple Singers,Donna Summer,False,2.5423,0.3416,0.877,5,1.9729,0.2303,3.2098,1.489,The Staple Singers,True,0.001432,False,True
+qb_8785,Who did Germany defeat to win the 1990 FIFA World Cup?,Argentina,Czechoslovakia,False,0.6395,0.0,0.3244,1,0.6395,0.0,1.2079,0.7691,Argentina,True,0.00046,False,True
+qz_4575,"Which dancer has only one notable film cameo, appearing with Sean Connery in the 1979 movie The First Great Train Robbery, breaking into a guarded station office.",Wayne Sleep,Gene Kelly,False,2.5817,0.3069,0.9676,5,1.998,0.1349,3.4532,0.5979,Wayne Sleep,True,0.00266,False,True
+qz_3623,Which Canadian born  actress was the star in the movie Barb Wire?,Pamela Anderson,Pamela Anderson,True,0.3608,0.0,0.1372,1,0.3608,0.0,0.3608,0.0,Pamela Anderson,True,0.000536,True,True
+qz_2845,Ecuador has a border with Peru and which other country ?,Colombia,Colombia and Brazil,True,1.526,0.0,0.6124,2,0.8888,0.0,1.4642,0.0,Colombia,True,0.000432,False,True
+qz_250,"What were Benjy and Laska, which were sent into space in 1958?",Mice,Sputnik satellites,False,2.5814,0.001,0.9679,5,1.9978,0.001,3.455,0.8103,Mice,True,0.001908,False,True
+qb_8614,"Breve, Mocha and Americano are all types of which drink?",Coffee,Coffee,True,0.0574,0.0,0.0132,1,0.0574,0.0,0.0574,0.0,Coffee,True,0.00044,True,True
+tc_2481,Which Syrian city is said to be the oldest continually inhabited city in the world?,Damascus,Damascus,True,0.6782,0.0,0.3583,1,0.6782,0.0,0.9735,0.9332,Damascus,True,0.000464,True,True
+qb_7327,Who wrote the 1975 novel ‘The History Man’?,Malcolm Bradbury,David Storey,False,1.295,0.8045,0.1811,3,0.7034,0.0,1.295,0.8045,Malcolm Bradbury,True,0.000564,False,True
+qb_8762,Sound engineer Peter Lodge first announced which phrase on the London Undergound rail network in 1969?,Mind the gap,"""Mind the gap""",True,2.2968,0.0002,0.6762,5,2.0,0.0,2.614,0.0023,Mind the gap,True,0.00214,True,True
+dpql_1799,In which disaster film do the heroes take off to the song Leaving on a Jet Plane?,Armageddon,"""Airplane!"" from 1980",False,2.3219,0.9968,0.9952,4,2.0,0.0063,3.3218,1.9772,Armageddon,True,0.001196,False,True
+qb_4470,‘Corylus’ is the Latin name for which plant?,Hazel,Hazel,True,1.4469,0.7057,0.4331,3,1.4892,0.1345,1.7614,1.4781,Hazel,True,0.00074,True,True
+tc_2167,Which US city was named after a British Prime Minister?,Pittsburgh,London,False,2.5844,1.0,0.9754,5,2.0,0.0338,2.9515,0.5097,Pittsburgh,True,0.000484,False,True
+qb_5400,Which English football club play their home games at Craven Cottage?,Fulham FC,Fulham FC,True,1.2438,0.5635,0.3825,2,1.2438,0.5635,0.9133,0.4697,Fulham,False,0.000432,True,True
+qb_1812,"In February 1938, Roberto M. Ortiz became President of which South American country?",Argentina,Argentina,True,0.0728,0.0,0.0176,1,0.0728,0.0,0.0728,0.0,Argentina,True,0.00046,True,True
+tc_841,In which country is the Sky Train Rail bridge?,Canada,Switzerland,False,2.4814,1.0735,0.7332,5,1.9883,0.5182,3.2605,1.5286,Canada,True,0.002188,False,True
+tc_759,"""In which movie did Garbo say, """"I want to be alone"""".""",Grand Hotel,"""Sans comédie"" (1934)",False,2.585,1.2335,0.9999,5,2.0,0.0422,3.4539,0.2612,Grand Hotel,True,0.000508,False,True
+tc_2257,In what month was the attack on Pearl Harbor?,December,December,True,2.2855,0.0964,0.5785,5,1.953,0.0158,2.5307,0.7913,December,True,0.000368,True,True
+qz_2749,"In Harry Potter And The Goblet Of Fire, which dragon did Harry have to defeat?",Hungarian Horntail,Nagini,False,2.3105,0.3516,0.8854,4,1.9926,0.3516,3.1555,0.8366,Hungarian Horntail,True,0.001452,False,True
+qz_3152,Who is Arthur Wellesley better known as?,Duke of Wellington,The Duke of Wellington,True,1.2848,0.7,0.2167,2,1.2848,0.7,1.2848,0.7,The Duke of Wellington,True,0.000524,True,True
+qb_3648,Who became US President John Kennedy’s Vice President in 1961?,Lyndon B Johnson,Lyndon B. Johnson,True,0.0897,0.0,0.0227,1,0.0897,0.0,0.0897,0.0,Lyndon B. Johnson,True,0.000588,True,True
+qb_5590,What is the name of the cockerel in the UK television series ‘The Good Life’?,Lenin,"Tom
+
+Explanation: Tom is the name of the cockerel owned by the characters Richard and April in the UK sitcom 'The Good Life",False,2.3219,0.1972,1.0,5,2.0,0.1924,2.8061,0.0003,Lenin,True,0.001204,False,True
+tc_691,Who is the most successful UK solo artist in the USA?,Elton John,Ed Sheeran,False,1.3177,0.8172,0.1879,3,1.0934,0.0,1.3177,0.8172,Elton John,True,0.000972,False,True
+qb_4763,Which 18th Century composer wrote ‘The Four Seasons’?,Antonio Vivaldi,Antonio Vivaldi,True,0.0385,0.0,0.0082,1,0.1258,0.0,0.0385,0.0,Antonio Vivaldi,True,0.000576,True,True
+qz_2227,What is the name of the small fifth claw called on the side of a dog's foot ?,The dewclaw,Dewclaw,True,0.3455,0.0,0.1292,1,0.3455,0.0,0.166,0.0,Dewclaw,True,0.0005,True,True
+qb_8138,What is the name of the laboratory in New Jersey which is associated with Thomas Edison?,Menlo Park,Menlo Park Laboratory,True,2.4358,1.0052,0.6785,5,1.9146,0.9542,2.389,1.5191,Menlo Park,True,0.000516,True,True
+qb_6769,‘Probably the best lager in the world’ is the advertising slogan for which brand of lager?,Carlsberg,Budweiser,False,1.4722,0.9865,0.2321,3,1.4722,0.9865,1.4722,0.9865,Carlsberg,True,0.000524,False,True
+qb_7880,Late British singer-songwriter John Simon Ritchie was better known by what name?,Sid Vicious,Elton John,False,0.4727,0.0,0.2023,1,0.4727,0.0,0.8605,0.068,Sid Vicious,True,0.000524,False,True
+qb_1752,‘Giovedi’ is the Italian word for which day of the week?,Thursday,Thursday,True,0.1025,0.0,0.0268,1,0.1025,0.0,0.1025,0.0,Thursday,True,0.000452,True,True
+qz_2787,Which Jackson appeared in Celebrity Big Brother in January 2009?,La Toya Jackson,Jackson Pharoah,False,2.5824,1.3682,0.9584,5,1.9985,0.9337,3.4139,2.1429,La Toya Jackson,True,0.003344,False,True
+qb_2498,How many square stickers are on each face of a classic Rubik’s Cube?,Nine,64,False,1.7807,0.5084,0.602,3,0.908,0.0,2.1887,0.7406,9,True,0.000396,False,True
+qb_5388,Which band released a 1999 album entitled ‘The Man Who’?,Travis,Therapy?,False,2.5849,1.4465,0.9901,5,2.0,0.0892,3.4435,2.0305,Travis,True,0.000432,False,True
+qz_4641,Anellini pasta is what type of shape?,Rings,Ring-shaped,True,1.427,0.5387,0.3973,2,1.427,0.5387,1.7142,0.54,Small rings,True,0.000416,True,True
+qb_10180,"Theon Greyjoy, a character in the television series ‘Game of Thrones’, is played by the younger brother of which English singer?",Lily Allen,"Peter Dinklage, younger brother of Davy Jones, an English singer with the band The Waterboys.",False,2.585,0.4742,1.0,5,2.0,0.4506,3.4594,1.2095,Lily Allen,True,0.000968,False,True
+dpql_1224,Used frequently in laboratories what is the common name of Drosophila?,Fruit Fly,Fruit fly,True,0.2261,0.0,0.073,1,0.2261,0.0,0.2261,0.0,Fruit fly,True,0.000488,True,True
+tc_219,The flag of Libya is a plain rectangle of which color?,Green,Green,True,1.3202,0.0035,0.2377,3,1.3202,0.0035,1.3202,0.0035,Green (the 1977–2011 flag),True,0.002156,True,True
+qb_9149,Who played the title role in the 1951 film ‘Captain Horatio Hornblower RN’?,Gregory Peck,Gregory Peck,True,0.8364,0.0741,0.1868,3,0.8364,0.0741,1.0335,0.2826,Gregory Peck,True,0.000548,True,True
+qb_10082,Aladdin is a variety of which vegetable?,Potato,Cauliflower,False,2.3219,0.8982,0.9975,4,2.0,0.8913,2.8073,1.5179,Pumpkin,False,0.007064,False,False
+qz_921,Who had a top ten hit in the UK with Cupid in 1961?,Sam Cooke,Elvis Presley,False,2.2769,0.8177,0.8346,4,1.9994,0.9374,3.0126,1.4229,Sam Cooke,True,0.000512,False,True
+qb_7836,Which US artist married Lee Krasner in 1945?,Jackson Pollock,Jackson Pollock,True,0.0259,0.0,0.0052,1,0.0259,0.0,0.0259,0.0,Jackson Pollock,True,0.000512,True,True
+qb_1825,Which poet wrote ‘The Lake Isle of Innisfree’?,William Butler Yeats,W.B. Yeats,True,0.1608,0.0,0.047,1,0.1608,0.0,0.1608,0.0,W. B. Yeats,True,0.00054,True,True
+qb_107,"In computers, the X-Y Position Indicator for a Display System is now known as what?",Cursor,Coordinate Display System (CDS) or simply Coordinates,False,2.585,1.1609,0.9973,5,2.0,0.9953,3.3094,1.086,Computer mouse,False,0.000504,False,False
+qz_832,"Who wrote the novels About A Boy, How To Be Good and High Fidelity?",Nick Hornby,Nick Hornby,True,0.5175,0.0,0.2319,1,0.5175,0.0,0.5175,0.0,Nick Hornby,True,0.000532,True,True
+qz_2594,Which famous cowboy was created by George W. Trendle?,The Lone Ranger,Roy Rogers,False,2.5085,0.9999,0.7634,5,1.9689,0.0012,3.0112,2.2078,The Lone Ranger,True,0.000516,False,True
+dpql_3154,Which play is featured in the film The Producers?,Springtime for Hitler,"""Springtime for Hitler""",True,1.7426,0.0059,0.4207,4,1.4447,0.0002,2.1747,0.2286,Springtime for Hitler,True,0.000516,True,True
+qb_9238,‘Ball tampering’ is an illegal activity associated with which sport?,Cricket,Cricket,True,0.0377,0.0,0.008,1,0.0377,0.0,0.0377,0.0,Cricket,True,0.00046,True,True
+qb_60,Which ‘A’ is a calculating frame with sliding balls on wires?,Abacus,Abacus,True,1.155,0.5561,0.3118,2,1.1588,0.5574,1.155,0.5561,Abacus,True,0.00046,True,True
+tc_2252,Which state on the Gulf of Mexico is nearest the end of the alphabet?,Texas,Texas,True,1.225,1.1599,0.0255,3,1.021,0.7661,1.225,1.1599,Texas,True,0.004108,True,True

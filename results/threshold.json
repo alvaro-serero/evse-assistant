@@ -1,0 +1,6 @@
+{
+ "threshold": 2.269077760079072,
+ "rule": "Youden's J = TPR - FPR maximised on the ROC of EVSE (M=5)",
+ "local_model": "Qwen/Qwen2.5-3B-Instruct",
+ "n_questions": 50
+}

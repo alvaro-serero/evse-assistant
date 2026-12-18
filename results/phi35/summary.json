@@ -1,0 +1,996 @@
+{
+ "n_questions": 50,
+ "local_model": "microsoft/Phi-3.5-mini-instruct (3.82B)",
+ "api_model": "claude-opus-5-5",
+ "by_m": {
+  "3": {
+   "local_accuracy": 0.56,
+   "auroc_evse": 0.862012987012987,
+   "auroc_evse_ci95": [
+    0.744762706918506,
+    0.9594285922410921
+   ],
+   "auroc_se": 0.6607142857142857,
+   "auroc_se_ci95": [
+    0.5083302545155993,
+    0.8060934934318555
+   ]
+  },
+  "5": {
+   "local_accuracy": 0.56,
+   "auroc_evse": 0.8928571428571429,
+   "auroc_evse_ci95": [
+    0.7949967948717949,
+    0.9707851025785807
+   ],
+   "auroc_se": 0.7857142857142857,
+   "auroc_se_ci95": [
+    0.6441059111078303,
+    0.907051282051282
+   ]
+  },
+  "10": {
+   "local_accuracy": 0.54,
+   "auroc_evse": 0.9194847020933977,
+   "auroc_evse_ci95": [
+    0.8374277601679393,
+    0.9805234017190539
+   ],
+   "auroc_se": 0.8582930756843801,
+   "auroc_se_ci95": [
+    0.7468805704099821,
+    0.9520095238095237
+   ]
+  }
+ },
+ "mean_unobserved_mass": 0.46870497567282177,
+ "mean_evse_correct": 0.8934993057664953,
+ "mean_evse_wrong": 2.1242187708845117,
+ "threshold": {
+  "evse": 2.3036794517319197,
+  "youden_j_evse": 0.6461038961038961,
+  "se": 0.14677504670444608,
+  "youden_j_se": 0.577922077922078,
+  "rule": "Youden's J = TPR - FPR maximised on the ROC of EVSE (M=5)"
+ },
+ "latency_s": {
+  "local_sampling_mean": 1.9191978266599108,
+  "local_scoring_mean": 0.0005625880599836819,
+  "api_mean": 1.1685102208601166
+ },
+ "api_accuracy": 0.94,
+ "api_cost_all_usd": 0.050688000000000004,
+ "tradeoff": {
+  "evse": [
+   {
+    "threshold": 0.025936526456913266,
+    "api_calls": 50,
+    "api_call_rate": 1.0,
+    "api_calls_saved": 0,
+    "accuracy": 0.94,
+    "cost_usd": 0.050688000000000004,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.03182966970517179,
+    "api_calls": 49,
+    "api_call_rate": 0.98,
+    "api_calls_saved": 1,
+    "accuracy": 0.94,
+    "cost_usd": 0.050176,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.03809791059495039,
+    "api_calls": 48,
+    "api_call_rate": 0.96,
+    "api_calls_saved": 2,
+    "accuracy": 0.94,
+    "cost_usd": 0.049715999999999996,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.04794697988366001,
+    "api_calls": 47,
+    "api_call_rate": 0.94,
+    "api_calls_saved": 3,
+    "accuracy": 0.94,
+    "cost_usd": 0.04914,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.06512048263618869,
+    "api_calls": 46,
+    "api_call_rate": 0.92,
+    "api_calls_saved": 4,
+    "accuracy": 0.94,
+    "cost_usd": 0.0487,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.08128023241221785,
+    "api_calls": 45,
+    "api_call_rate": 0.9,
+    "api_calls_saved": 5,
+    "accuracy": 0.94,
+    "cost_usd": 0.048240000000000005,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.09611018620703145,
+    "api_calls": 44,
+    "api_call_rate": 0.88,
+    "api_calls_saved": 6,
+    "accuracy": 0.94,
+    "cost_usd": 0.047652000000000014,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.13162689857022952,
+    "api_calls": 43,
+    "api_call_rate": 0.86,
+    "api_calls_saved": 7,
+    "accuracy": 0.94,
+    "cost_usd": 0.047200000000000006,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.17704383896497294,
+    "api_calls": 42,
+    "api_call_rate": 0.84,
+    "api_calls_saved": 8,
+    "accuracy": 0.94,
+    "cost_usd": 0.04666000000000001,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.20971986650882135,
+    "api_calls": 41,
+    "api_call_rate": 0.82,
+    "api_calls_saved": 9,
+    "accuracy": 0.94,
+    "cost_usd": 0.046112,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.28581010260756007,
+    "api_calls": 40,
+    "api_call_rate": 0.8,
+    "api_calls_saved": 10,
+    "accuracy": 0.94,
+    "cost_usd": 0.045624,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.35312804349437577,
+    "api_calls": 39,
+    "api_call_rate": 0.78,
+    "api_calls_saved": 11,
+    "accuracy": 0.94,
+    "cost_usd": 0.045124,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.41671891068475125,
+    "api_calls": 38,
+    "api_call_rate": 0.76,
+    "api_calls_saved": 12,
+    "accuracy": 0.94,
+    "cost_usd": 0.044588,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.49510748010213257,
+    "api_calls": 37,
+    "api_call_rate": 0.74,
+    "api_calls_saved": 13,
+    "accuracy": 0.92,
+    "cost_usd": 0.044064000000000006,
+    "fixed_by_api": 19,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.5785346771785207,
+    "api_calls": 36,
+    "api_call_rate": 0.72,
+    "api_calls_saved": 14,
+    "accuracy": 0.92,
+    "cost_usd": 0.04353200000000001,
+    "fixed_by_api": 19,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.658881258601277,
+    "api_calls": 35,
+    "api_call_rate": 0.7,
+    "api_calls_saved": 15,
+    "accuracy": 0.9,
+    "cost_usd": 0.043072,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.7573216831394605,
+    "api_calls": 34,
+    "api_call_rate": 0.68,
+    "api_calls_saved": 16,
+    "accuracy": 0.9,
+    "cost_usd": 0.04260800000000001,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.9956963746042689,
+    "api_calls": 33,
+    "api_call_rate": 0.66,
+    "api_calls_saved": 17,
+    "accuracy": 0.9,
+    "cost_usd": 0.04206,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 1.1900127168306653,
+    "api_calls": 32,
+    "api_call_rate": 0.64,
+    "api_calls_saved": 18,
+    "accuracy": 0.9,
+    "cost_usd": 0.0416,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 1.2344430022691415,
+    "api_calls": 31,
+    "api_call_rate": 0.62,
+    "api_calls_saved": 19,
+    "accuracy": 0.9,
+    "cost_usd": 0.037492000000000004,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 1.264314076251714,
+    "api_calls": 30,
+    "api_call_rate": 0.6,
+    "api_calls_saved": 20,
+    "accuracy": 0.92,
+    "cost_usd": 0.03706,
+    "fixed_by_api": 18,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.2898983555200267,
+    "api_calls": 29,
+    "api_call_rate": 0.58,
+    "api_calls_saved": 21,
+    "accuracy": 0.92,
+    "cost_usd": 0.036536,
+    "fixed_by_api": 18,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.3063581992537592,
+    "api_calls": 28,
+    "api_call_rate": 0.56,
+    "api_calls_saved": 22,
+    "accuracy": 0.9,
+    "cost_usd": 0.035972000000000004,
+    "fixed_by_api": 17,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.3189753662043588,
+    "api_calls": 27,
+    "api_call_rate": 0.54,
+    "api_calls_saved": 23,
+    "accuracy": 0.88,
+    "cost_usd": 0.035,
+    "fixed_by_api": 16,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.3736455517666797,
+    "api_calls": 26,
+    "api_call_rate": 0.52,
+    "api_calls_saved": 24,
+    "accuracy": 0.88,
+    "cost_usd": 0.03284400000000001,
+    "fixed_by_api": 16,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.4369540544880333,
+    "api_calls": 25,
+    "api_call_rate": 0.5,
+    "api_calls_saved": 25,
+    "accuracy": 0.88,
+    "cost_usd": 0.032428000000000005,
+    "fixed_by_api": 16,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.459522114722641,
+    "api_calls": 24,
+    "api_call_rate": 0.48,
+    "api_calls_saved": 26,
+    "accuracy": 0.88,
+    "cost_usd": 0.031688,
+    "fixed_by_api": 16,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.4990908341020865,
+    "api_calls": 23,
+    "api_call_rate": 0.46,
+    "api_calls_saved": 27,
+    "accuracy": 0.86,
+    "cost_usd": 0.031163999999999997,
+    "fixed_by_api": 15,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.6343175372156098,
+    "api_calls": 22,
+    "api_call_rate": 0.44,
+    "api_calls_saved": 28,
+    "accuracy": 0.86,
+    "cost_usd": 0.030732,
+    "fixed_by_api": 15,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.7616753670243162,
+    "api_calls": 21,
+    "api_call_rate": 0.42,
+    "api_calls_saved": 29,
+    "accuracy": 0.86,
+    "cost_usd": 0.030216,
+    "fixed_by_api": 15,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.8329625813489256,
+    "api_calls": 20,
+    "api_call_rate": 0.4,
+    "api_calls_saved": 30,
+    "accuracy": 0.84,
+    "cost_usd": 0.02982,
+    "fixed_by_api": 14,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.0810317415284354,
+    "api_calls": 19,
+    "api_call_rate": 0.38,
+    "api_calls_saved": 31,
+    "accuracy": 0.84,
+    "cost_usd": 0.029396,
+    "fixed_by_api": 14,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.2811597617714185,
+    "api_calls": 18,
+    "api_call_rate": 0.36,
+    "api_calls_saved": 32,
+    "accuracy": 0.82,
+    "cost_usd": 0.028884,
+    "fixed_by_api": 13,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.2911405769412267,
+    "api_calls": 17,
+    "api_call_rate": 0.34,
+    "api_calls_saved": 33,
+    "accuracy": 0.82,
+    "cost_usd": 0.028515999999999996,
+    "fixed_by_api": 13,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.3036794517319197,
+    "api_calls": 16,
+    "api_call_rate": 0.32,
+    "api_calls_saved": 34,
+    "accuracy": 0.82,
+    "cost_usd": 0.026375999999999997,
+    "fixed_by_api": 13,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.316224064123721,
+    "api_calls": 15,
+    "api_call_rate": 0.3,
+    "api_calls_saved": 35,
+    "accuracy": 0.8,
+    "cost_usd": 0.024923999999999998,
+    "fixed_by_api": 12,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.3219114056861523,
+    "api_calls": 14,
+    "api_call_rate": 0.28,
+    "api_calls_saved": 36,
+    "accuracy": 0.78,
+    "cost_usd": 0.023728,
+    "fixed_by_api": 11,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.3219238331802883,
+    "api_calls": 13,
+    "api_call_rate": 0.26,
+    "api_calls_saved": 37,
+    "accuracy": 0.78,
+    "cost_usd": 0.016663999999999998,
+    "fixed_by_api": 11,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.3788654875400423,
+    "api_calls": 12,
+    "api_call_rate": 0.24,
+    "api_calls_saved": 38,
+    "accuracy": 0.76,
+    "cost_usd": 0.015459999999999998,
+    "fixed_by_api": 10,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.458595072863578,
+    "api_calls": 11,
+    "api_call_rate": 0.22,
+    "api_calls_saved": 39,
+    "accuracy": 0.76,
+    "cost_usd": 0.014943999999999999,
+    "fixed_by_api": 10,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.4949481908867774,
+    "api_calls": 10,
+    "api_call_rate": 0.2,
+    "api_calls_saved": 40,
+    "accuracy": 0.74,
+    "cost_usd": 0.012756,
+    "fixed_by_api": 9,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.525408344268052,
+    "api_calls": 9,
+    "api_call_rate": 0.18,
+    "api_calls_saved": 41,
+    "accuracy": 0.72,
+    "cost_usd": 0.01224,
+    "fixed_by_api": 8,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.561849505482697,
+    "api_calls": 8,
+    "api_call_rate": 0.16,
+    "api_calls_saved": 42,
+    "accuracy": 0.7,
+    "cost_usd": 0.010808,
+    "fixed_by_api": 7,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5815381316734705,
+    "api_calls": 7,
+    "api_call_rate": 0.14,
+    "api_calls_saved": 43,
+    "accuracy": 0.68,
+    "cost_usd": 0.0089,
+    "fixed_by_api": 6,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5820427778333777,
+    "api_calls": 6,
+    "api_call_rate": 0.12,
+    "api_calls_saved": 44,
+    "accuracy": 0.66,
+    "cost_usd": 0.006240000000000001,
+    "fixed_by_api": 5,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5834121312530547,
+    "api_calls": 5,
+    "api_call_rate": 0.1,
+    "api_calls_saved": 45,
+    "accuracy": 0.64,
+    "cost_usd": 0.002896,
+    "fixed_by_api": 4,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5846419107824596,
+    "api_calls": 4,
+    "api_call_rate": 0.08,
+    "api_calls_saved": 46,
+    "accuracy": 0.62,
+    "cost_usd": 0.002412,
+    "fixed_by_api": 3,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5849065826383004,
+    "api_calls": 3,
+    "api_call_rate": 0.06,
+    "api_calls_saved": 47,
+    "accuracy": 0.6,
+    "cost_usd": 0.00198,
+    "fixed_by_api": 2,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.584957685754297,
+    "api_calls": 2,
+    "api_call_rate": 0.04,
+    "api_calls_saved": 48,
+    "accuracy": 0.6,
+    "cost_usd": 0.0014759999999999999,
+    "fixed_by_api": 2,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.5849624985003183,
+    "api_calls": 1,
+    "api_call_rate": 0.02,
+    "api_calls_saved": 49,
+    "accuracy": 0.58,
+    "cost_usd": 0.000968,
+    "fixed_by_api": 1,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 2.58496350071907,
+    "api_calls": 0,
+    "api_call_rate": 0.0,
+    "api_calls_saved": 50,
+    "accuracy": 0.56,
+    "cost_usd": 0.0,
+    "fixed_by_api": 0,
+    "broken_by_api": 0
+   }
+  ],
+  "se": [
+   {
+    "threshold": -1e-06,
+    "api_calls": 50,
+    "api_call_rate": 1.0,
+    "api_calls_saved": 0,
+    "accuracy": 0.94,
+    "cost_usd": 0.050688000000000004,
+    "fixed_by_api": 20,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 9.851780928301048e-14,
+    "api_calls": 34,
+    "api_call_rate": 0.68,
+    "api_calls_saved": 16,
+    "accuracy": 0.9,
+    "cost_usd": 0.04260800000000001,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 8.143492745509708e-05,
+    "api_calls": 33,
+    "api_call_rate": 0.66,
+    "api_calls_saved": 17,
+    "accuracy": 0.9,
+    "cost_usd": 0.042176000000000005,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.00059852051184741,
+    "api_calls": 32,
+    "api_call_rate": 0.64,
+    "api_calls_saved": 18,
+    "accuracy": 0.9,
+    "cost_usd": 0.040036,
+    "fixed_by_api": 18,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.0022725708554460346,
+    "api_calls": 31,
+    "api_call_rate": 0.62,
+    "api_calls_saved": 19,
+    "accuracy": 0.88,
+    "cost_usd": 0.038128,
+    "fixed_by_api": 17,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.0046997033538307325,
+    "api_calls": 30,
+    "api_call_rate": 0.6,
+    "api_calls_saved": 20,
+    "accuracy": 0.88,
+    "cost_usd": 0.035972000000000004,
+    "fixed_by_api": 17,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.03997456941659449,
+    "api_calls": 29,
+    "api_call_rate": 0.58,
+    "api_calls_saved": 21,
+    "accuracy": 0.88,
+    "cost_usd": 0.035456,
+    "fixed_by_api": 17,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.08521127382554206,
+    "api_calls": 28,
+    "api_call_rate": 0.56,
+    "api_calls_saved": 22,
+    "accuracy": 0.88,
+    "cost_usd": 0.034907999999999995,
+    "fixed_by_api": 17,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.14677504670444608,
+    "api_calls": 27,
+    "api_call_rate": 0.54,
+    "api_calls_saved": 23,
+    "accuracy": 0.88,
+    "cost_usd": 0.034539999999999994,
+    "fixed_by_api": 17,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.252055286947263,
+    "api_calls": 26,
+    "api_call_rate": 0.52,
+    "api_calls_saved": 24,
+    "accuracy": 0.86,
+    "cost_usd": 0.033336,
+    "fixed_by_api": 16,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.3242639935448649,
+    "api_calls": 25,
+    "api_call_rate": 0.5,
+    "api_calls_saved": 25,
+    "accuracy": 0.84,
+    "cost_usd": 0.030676000000000002,
+    "fixed_by_api": 15,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.3466266374453726,
+    "api_calls": 24,
+    "api_call_rate": 0.48,
+    "api_calls_saved": 26,
+    "accuracy": 0.82,
+    "cost_usd": 0.029244,
+    "fixed_by_api": 14,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.41291826172491786,
+    "api_calls": 23,
+    "api_call_rate": 0.46,
+    "api_calls_saved": 27,
+    "accuracy": 0.8,
+    "cost_usd": 0.027791999999999997,
+    "fixed_by_api": 13,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.4913093479128494,
+    "api_calls": 22,
+    "api_call_rate": 0.44,
+    "api_calls_saved": 28,
+    "accuracy": 0.78,
+    "cost_usd": 0.026823999999999997,
+    "fixed_by_api": 12,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.5235825301306661,
+    "api_calls": 21,
+    "api_call_rate": 0.42,
+    "api_calls_saved": 29,
+    "accuracy": 0.76,
+    "cost_usd": 0.026427999999999997,
+    "fixed_by_api": 11,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.5474216395235609,
+    "api_calls": 20,
+    "api_call_rate": 0.4,
+    "api_calls_saved": 30,
+    "accuracy": 0.76,
+    "cost_usd": 0.026011999999999997,
+    "fixed_by_api": 11,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.5598011367359439,
+    "api_calls": 19,
+    "api_call_rate": 0.38,
+    "api_calls_saved": 31,
+    "accuracy": 0.76,
+    "cost_usd": 0.025552,
+    "fixed_by_api": 11,
+    "broken_by_api": 1
+   },
+   {
+    "threshold": 0.6317383821727497,
+    "api_calls": 18,
+    "api_call_rate": 0.36,
+    "api_calls_saved": 32,
+    "accuracy": 0.78,
+    "cost_usd": 0.02512,
+    "fixed_by_api": 11,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.7028234368859716,
+    "api_calls": 17,
+    "api_call_rate": 0.34,
+    "api_calls_saved": 33,
+    "accuracy": 0.78,
+    "cost_usd": 0.024596,
+    "fixed_by_api": 11,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.7550685624212732,
+    "api_calls": 16,
+    "api_call_rate": 0.32,
+    "api_calls_saved": 34,
+    "accuracy": 0.78,
+    "cost_usd": 0.023856,
+    "fixed_by_api": 11,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.8108537167401839,
+    "api_calls": 15,
+    "api_call_rate": 0.3,
+    "api_calls_saved": 35,
+    "accuracy": 0.76,
+    "cost_usd": 0.023292,
+    "fixed_by_api": 10,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.817467326046007,
+    "api_calls": 14,
+    "api_call_rate": 0.28,
+    "api_calls_saved": 36,
+    "accuracy": 0.74,
+    "cost_usd": 0.02232,
+    "fixed_by_api": 9,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.8579724904169912,
+    "api_calls": 13,
+    "api_call_rate": 0.26,
+    "api_calls_saved": 37,
+    "accuracy": 0.72,
+    "cost_usd": 0.021808,
+    "fixed_by_api": 8,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.9423709948790465,
+    "api_calls": 12,
+    "api_call_rate": 0.24,
+    "api_calls_saved": 38,
+    "accuracy": 0.72,
+    "cost_usd": 0.014744,
+    "fixed_by_api": 8,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.9916666191601431,
+    "api_calls": 11,
+    "api_call_rate": 0.22,
+    "api_calls_saved": 39,
+    "accuracy": 0.7,
+    "cost_usd": 0.01422,
+    "fixed_by_api": 7,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.9983490327780846,
+    "api_calls": 10,
+    "api_call_rate": 0.2,
+    "api_calls_saved": 40,
+    "accuracy": 0.68,
+    "cost_usd": 0.013024,
+    "fixed_by_api": 6,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 0.9999265305778519,
+    "api_calls": 9,
+    "api_call_rate": 0.18,
+    "api_calls_saved": 41,
+    "accuracy": 0.66,
+    "cost_usd": 0.012507999999999998,
+    "fixed_by_api": 5,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.0025924466426595,
+    "api_calls": 8,
+    "api_call_rate": 0.16,
+    "api_calls_saved": 42,
+    "accuracy": 0.64,
+    "cost_usd": 0.012024,
+    "fixed_by_api": 4,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.0393264643469902,
+    "api_calls": 7,
+    "api_call_rate": 0.14,
+    "api_calls_saved": 43,
+    "accuracy": 0.64,
+    "cost_usd": 0.011508,
+    "fixed_by_api": 4,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.1166725120668253,
+    "api_calls": 6,
+    "api_call_rate": 0.12,
+    "api_calls_saved": 44,
+    "accuracy": 0.62,
+    "cost_usd": 0.00932,
+    "fixed_by_api": 3,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.1604134395344494,
+    "api_calls": 5,
+    "api_call_rate": 0.1,
+    "api_calls_saved": 45,
+    "accuracy": 0.62,
+    "cost_usd": 0.0052120000000000005,
+    "fixed_by_api": 3,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.197226273554037,
+    "api_calls": 4,
+    "api_call_rate": 0.08,
+    "api_calls_saved": 46,
+    "accuracy": 0.62,
+    "cost_usd": 0.004708,
+    "fixed_by_api": 3,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.3008522630182549,
+    "api_calls": 3,
+    "api_call_rate": 0.06,
+    "api_calls_saved": 47,
+    "accuracy": 0.6,
+    "cost_usd": 0.0042,
+    "fixed_by_api": 2,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.4073713084227015,
+    "api_calls": 2,
+    "api_call_rate": 0.04,
+    "api_calls_saved": 48,
+    "accuracy": 0.58,
+    "cost_usd": 0.000856,
+    "fixed_by_api": 1,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.5410072082394937,
+    "api_calls": 1,
+    "api_call_rate": 0.02,
+    "api_calls_saved": 49,
+    "accuracy": 0.56,
+    "cost_usd": 0.000424,
+    "fixed_by_api": 0,
+    "broken_by_api": 0
+   },
+   {
+    "threshold": 1.6354659289138302,
+    "api_calls": 0,
+    "api_call_rate": 0.0,
+    "api_calls_saved": 50,
+    "accuracy": 0.56,
+    "cost_usd": 0.0,
+    "fixed_by_api": 0,
+    "broken_by_api": 0
+   }
+  ]
+ },
+ "at_threshold": {
+  "threshold": 2.3036794517319197,
+  "api_calls": 16,
+  "api_call_rate": 0.32,
+  "api_calls_saved": 34,
+  "accuracy": 0.82,
+  "cost_usd": 0.026375999999999997,
+  "fixed_by_api": 13,
+  "broken_by_api": 0
+ },
+ "at_threshold_se": {
+  "threshold": 0.14677504670444608,
+  "api_calls": 27,
+  "api_call_rate": 0.54,
+  "api_calls_saved": 23,
+  "accuracy": 0.88,
+  "cost_usd": 0.034539999999999994,
+  "fixed_by_api": 17,
+  "broken_by_api": 1
+ },
+ "random_gate_accuracy_same_rate": 0.6816,
+ "loo_hybrid_accuracy": 0.82,
+ "tradeoff_area_evse": 0.8353999999999999,
+ "tradeoff_area_se": 0.8046,
+ "judge": {
+  "local_accuracy_string": 0.56,
+  "local_accuracy_judge": 0.54,
+  "agreement": 0.98,
+  "cohen_kappa": 0.9596122778675282,
+  "auroc_evse_judge_labels": 0.893719806763285,
+  "auroc_se_judge_labels": 0.7697262479871175,
+  "disagreements": [
+   {
+    "question": "Ecuador has a border with Peru and which other country ?",
+    "answer": "Colombia and Brazil",
+    "reference": "Colombia",
+    "string": true,
+    "judge": false
+   }
+  ],
+  "api_accuracy_judge": 0.96
+ },
+ "demo_examples": {
+  "confident": {
+   "question": "Which US artist married Lee Krasner in 1945?",
+   "evse": 0.025937526456913267,
+   "answer": "Jackson Pollock"
+  },
+  "escalated": {
+   "question": "Theon Greyjoy, a character in the television series ‘Game of Thrones’, is played by the younger brother of which English singer?",
+   "evse": 2.5849625007190697,
+   "answer": "Peter Dinklage, younger brother of Davy Jones, an English singer with the band The Waterboys.",
+   "api_answer": "Lily Allen",
+   "reference": "Lily Allen"
+  }
+ },
+ "local_model_parameters": 3821079552
+}
